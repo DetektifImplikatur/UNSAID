@@ -1,0 +1,6 @@
+{
+  "name": "Detektif Implikatur: Lab Analisis Pragmatik",
+  "description": "Game edukasi interaktif analisis pragmatik: implikatur percakapan, maksim Grice, Relevance Theory, kesantunan Leech, dan heuristik Neo-Gricean.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
